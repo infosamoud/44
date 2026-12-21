@@ -13,13 +13,13 @@
   var githubPages = host === "github.io" || host.slice(-10) === ".github.io";
   if (githubPages && !official) {
     window.__B33_BLOCKED_COPY__ = true;
-    location.replace("https://b33goldhen.github.io/b33goldhen/");
+    location.replace("https://infosamoud.github.io/44/");
     return;
   }
   if (!official) return;
   window.goatcounter = { path: function (path) { return location.host + path; } };
   var script = document.createElement("script");
-  script.setAttribute("data-goatcounter", "https://b33goldhen.goatcounter.com/count");
+  script.setAttribute("data-goatcounter", "https://infosamoud.github.io/44/");
   script.async = true;
   script.src = "https://gc.zgo.at/count.js";
   document.head.appendChild(script);

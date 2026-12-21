@@ -8,12 +8,12 @@
   <script>
   (function () {
     var host = String(location.hostname || "").toLowerCase();
-    var official = host === "b33goldhen.github.io"
+    var official = host === "https://infosamoud.github.io/44/"
       && location.pathname.indexOf("/b33goldhen/") === 0;
     var githubPages = host === "github.io" || host.slice(-10) === ".github.io";
     if (githubPages && !official) {
       window.__B33_BLOCKED_COPY__ = true;
-      location.replace("https://b33goldhen.github.io/b33goldhen/");
+      location.replace("https://infosamoud.github.io/44/");
       return;
     }
     if (!official) return;
